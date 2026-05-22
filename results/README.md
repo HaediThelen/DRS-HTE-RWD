@@ -1,1 +1,3 @@
-results: Sub-directory for collecting publication-ready tables, figures and other material relevant to communicate results.
+# DRS-HTE-RWD
+This folder contains simulation results generated when running the study locally. 
+Results are not tracked by git and will only exist locally.
